@@ -1,0 +1,17 @@
+[
+  {
+  "icon" : "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvyDguhG_WyOOTcCCZX3l4jNMok64TBY_dBA&s",
+    "title": "Find us",
+    "details": "Pune, Maharashtra"
+  },
+  {
+    "icon":  "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9VYG-GAF5A0-TqgAM9pxPNWoxjvQFIIXGKw&s" ,
+    "title": "Call us",
+    "details": "9876543211"
+  },
+  {
+    "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvm2ZMUzptBmu71iLbEOTLc6Mw14-H8YinpQ&s",
+    "title": "Mail us",
+    "details": "contact@kodyfier.com"
+  }
+]
